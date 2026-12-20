@@ -1,0 +1,43 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Secrets and protected data
+.env
+.env.*
+*.pem
+*.key
+credentials*
+data/restricted/*
+!data/restricted/.gitkeep
+
+# Raw/processed data are versioned outside git by default; keep only structure
+data/raw/*
+data/processed/*
+data/external/*
+!data/*/.gitkeep
+
+# Source code uploaded for translation (may be third-party or confidential)
+translations/incoming/*
+!translations/incoming/.gitkeep
+
+# Collected results (copies of files kept elsewhere in the studio)
+*-all-results/
+*-all-results.zip
+
+# Runtime state
+production/session-state/*
+!production/session-state/.gitkeep
+production/model-team/
+
+# Python / Julia / MATLAB artifacts
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+Manifest.toml
+*.asv
+*.mexw64
+*.log
+
+# Private fixtures (unpublished instances); never committed
+tests/private/*
+!tests/private/README.md
+studio-config.local.yaml
